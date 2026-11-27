@@ -1,0 +1,49 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Model weights (too large for GitHub) ---
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+fine_tuned_*/
+
+# --- Datasets & source material (large / copyrighted) ---
+*.zip
+*.pdf
+dataset/
+our dataset/
+With Desc*/
+without-desc/
+Modern Operating System*/
+*.csv
+*.xlsx
+dataset_entries.json
+image_text_dataset.json
+
+# --- Generated output ---
+output-images/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
